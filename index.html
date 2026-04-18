@@ -1,0 +1,1152 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>あひる式クリエイティブ実践パッケージ｜先行価格9,800円</title>
+  <meta name="description" content="画像生成AI、また買って終わるつもりですか。作れるだけで終わらないパッケージ。先行9,800円。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600;700;900&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --cream:  #F8F0E3;
+      --cream2: #F2E4CC;
+      --cream3: #EDD9B8;
+      --brown:  #5C3D1E;
+      --brown2: #7B5230;
+      --gold:   #C9913D;
+      --gold2:  #A8742A;
+      --gold3:  #E8B96A;
+      --red:    #8B2020;
+      --text:   #3A2410;
+      --text2:  #5C3D1E;
+      --white:  #FFFDF8;
+      --shadow: rgba(92,61,30,0.15);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: "Noto Sans JP","Hiragino Sans",sans-serif;
+      background: var(--cream);
+      color: var(--text);
+      line-height: 1.85;
+      overflow-x: hidden;
+    }
+    a { text-decoration: none; color: inherit; }
+    img { max-width: 100%; display: block; }
+
+    /* ── STICKY NAV ── */
+    .sticky-nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+      background: rgba(92,61,30,0.97);
+      backdrop-filter: blur(8px);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0.7rem 1.2rem;
+      box-shadow: 0 2px 16px rgba(0,0,0,0.2);
+    }
+    .sticky-nav .nav-title {
+      font-size: 0.7rem;
+      font-weight: 700;
+      color: var(--gold3);
+      letter-spacing: 0.05em;
+      flex: 1;
+      padding-right: 1rem;
+    }
+    .sticky-nav .nav-btn {
+      background: linear-gradient(135deg, var(--gold), var(--gold2));
+      color: var(--white);
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 0.5rem 1.1rem;
+      border-radius: 4px;
+      white-space: nowrap;
+      letter-spacing: 0.05em;
+    }
+
+    /* ── ORNAMENTS ── */
+    .ornament {
+      text-align: center;
+      color: var(--gold);
+      font-size: 1.2rem;
+      letter-spacing: 0.3em;
+      margin: 0.3rem 0;
+      opacity: 0.7;
+    }
+    .divider {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      margin: 1.5rem auto;
+      max-width: 480px;
+    }
+    .divider::before, .divider::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(to right, transparent, var(--gold), transparent);
+    }
+    .divider-icon { color: var(--gold); font-size: 1rem; }
+
+    /* ── SECTIONS ── */
+    section {
+      padding: 4rem 1.5rem;
+      max-width: 640px;
+      margin: 0 auto;
+    }
+    .sec-label {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.25em;
+      color: var(--gold2);
+      text-transform: uppercase;
+      text-align: center;
+      margin-bottom: 0.4rem;
+    }
+    .sec-h2 {
+      font-family: "Noto Serif JP", serif;
+      font-size: clamp(1.3rem, 5vw, 2rem);
+      font-weight: 900;
+      color: var(--brown);
+      text-align: center;
+      line-height: 1.5;
+      margin-bottom: 0.3rem;
+    }
+
+    /* ── HERO ── */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 5rem 1.5rem 4rem;
+      background: radial-gradient(ellipse at 50% 0%, rgba(201,145,61,0.12) 0%, transparent 60%), var(--cream);
+      position: relative;
+    }
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: radial-gradient(circle, rgba(201,145,61,0.07) 1px, transparent 1px);
+      background-size: 32px 32px;
+      pointer-events: none;
+    }
+    .hero-badge {
+      background: linear-gradient(135deg, var(--gold), var(--gold2));
+      color: var(--white);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      padding: 0.35rem 1.1rem;
+      border-radius: 999px;
+      margin-bottom: 1.5rem;
+      box-shadow: 0 2px 12px rgba(168,116,42,0.3);
+    }
+    .hero-copy {
+      font-family: "Noto Serif JP", serif;
+      font-size: clamp(1.5rem, 6.5vw, 2.6rem);
+      font-weight: 900;
+      color: var(--brown);
+      line-height: 1.4;
+    }
+    .hero-copy .accent { color: var(--red); }
+    .hero-sub {
+      font-size: 0.95rem;
+      color: var(--text2);
+      line-height: 2;
+      margin: 1.2rem 0 1.5rem;
+    }
+    .hero-title-block {
+      margin: 1.5rem 0;
+      border-top: 2px solid var(--gold3);
+      border-bottom: 2px solid var(--gold3);
+      padding: 1rem 0;
+    }
+    .hero-product-name {
+      font-family: "Noto Serif JP", serif;
+      font-size: clamp(1rem, 4vw, 1.5rem);
+      font-weight: 700;
+      color: var(--brown);
+      letter-spacing: 0.05em;
+    }
+    .hero-items {
+      list-style: none;
+      text-align: left;
+      margin: 1.2rem auto;
+      max-width: 400px;
+    }
+    .hero-items li {
+      padding: 0.3rem 0 0.3rem 1.4rem;
+      position: relative;
+      font-size: 0.88rem;
+      color: var(--text2);
+    }
+    .hero-items li::before { content: "✦"; position: absolute; left: 0; color: var(--gold); font-size: 0.7rem; top: 0.5rem; }
+    .hero-price-block { margin: 1.2rem 0; }
+    .hero-price-label { font-size: 0.82rem; color: var(--text2); }
+    .hero-price {
+      font-family: "Noto Serif JP", serif;
+      font-size: clamp(2rem, 9vw, 3rem);
+      font-weight: 900;
+      color: var(--red);
+      line-height: 1;
+    }
+    .hero-price-note { font-size: 0.78rem; color: var(--text2); margin-top: 0.3rem; }
+
+    /* ── CTA BUTTON ── */
+    .cta-btn {
+      display: block;
+      width: 100%;
+      max-width: 420px;
+      margin: 1.2rem auto 0;
+      padding: 1.2rem 2rem;
+      background: linear-gradient(135deg, #C9913D 0%, #A8742A 100%);
+      color: var(--white);
+      font-family: "Noto Serif JP", serif;
+      font-size: 1.05rem;
+      font-weight: 700;
+      text-align: center;
+      border-radius: 4px;
+      box-shadow: 0 4px 20px rgba(168,116,42,0.4);
+      letter-spacing: 0.05em;
+      transition: transform 0.15s, box-shadow 0.15s;
+      position: relative;
+      overflow: hidden;
+    }
+    .cta-btn::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(255,255,255,0.15) 0%, transparent 50%);
+    }
+    .cta-btn:hover { transform: translateY(-2px); box-shadow: 0 6px 28px rgba(168,116,42,0.5); }
+    .cta-btn span { position: relative; z-index: 1; }
+    .cta-sub { text-align: center; font-size: 0.78rem; color: var(--text2); margin-top: 0.5rem; opacity: 0.7; }
+
+    /* ── COUNTDOWN ── */
+    .countdown-wrap {
+      background: var(--brown);
+      padding: 2rem 1.5rem;
+      text-align: center;
+    }
+    .countdown-label {
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      color: var(--gold3);
+      margin-bottom: 0.8rem;
+    }
+    .countdown {
+      display: flex;
+      justify-content: center;
+      align-items: flex-end;
+      gap: 0.5rem;
+    }
+    .cd-unit {
+      text-align: center;
+    }
+    .cd-num {
+      font-family: "Noto Serif JP", serif;
+      font-size: clamp(2rem, 8vw, 3rem);
+      font-weight: 900;
+      color: var(--gold3);
+      line-height: 1;
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(201,145,61,0.3);
+      border-radius: 6px;
+      padding: 0.3rem 0.6rem;
+      min-width: 2.8rem;
+    }
+    .cd-label {
+      font-size: 0.65rem;
+      color: rgba(248,240,227,0.6);
+      margin-top: 0.3rem;
+      letter-spacing: 0.1em;
+    }
+    .cd-sep {
+      font-size: 2rem;
+      color: var(--gold3);
+      opacity: 0.5;
+      padding-bottom: 0.6rem;
+    }
+    .countdown-note {
+      font-size: 0.8rem;
+      color: rgba(248,240,227,0.7);
+      margin-top: 0.8rem;
+    }
+
+    /* ── PROBLEM ── */
+    .thought-box {
+      background: var(--white);
+      border-left: 4px solid var(--gold3);
+      padding: 1.1rem 1.3rem;
+      margin: 1.3rem 0;
+      border-radius: 0 4px 4px 0;
+      font-size: 0.93rem;
+      line-height: 2;
+    }
+    .problem-list { list-style: none; margin: 1.3rem 0; }
+    .problem-list li {
+      padding: 0.65rem 0 0.65rem 1.8rem;
+      position: relative;
+      border-bottom: 1px solid rgba(201,145,61,0.2);
+      font-size: 0.93rem;
+    }
+    .problem-list li:last-child { border-bottom: none; }
+    .problem-list li::before { content: "×"; position: absolute; left: 0; color: var(--red); font-weight: 700; }
+    .loop-box {
+      background: linear-gradient(135deg, rgba(139,32,32,0.05), rgba(92,61,30,0.05));
+      border: 1px solid rgba(139,32,32,0.2);
+      border-radius: 8px;
+      padding: 1.3rem;
+      margin: 1.3rem 0;
+      text-align: center;
+    }
+    .loop-steps { display: flex; flex-direction: column; gap: 0.4rem; align-items: center; margin: 0.8rem 0; }
+    .loop-step {
+      background: rgba(139,32,32,0.07);
+      border-radius: 4px;
+      padding: 0.45rem 1.3rem;
+      font-size: 0.88rem;
+      color: var(--brown);
+      font-weight: 500;
+    }
+    .loop-arrow { color: var(--red); font-size: 0.9rem; }
+    .insight-box {
+      background: var(--white);
+      border: 2px solid var(--gold3);
+      border-radius: 8px;
+      padding: 1.6rem 1.3rem;
+      text-align: center;
+      margin: 1.8rem 0;
+    }
+    .insight-box p {
+      font-family: "Noto Serif JP", serif;
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: var(--brown);
+      line-height: 1.8;
+    }
+    .insight-box .highlight { color: var(--red); font-size: 1.05em; }
+
+    /* ── SOLUTION ── */
+    .vs-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0.8rem; margin: 1.3rem 0; }
+    .vs-col { border-radius: 8px; padding: 1.1rem; }
+    .vs-col.bad  { background: rgba(139,32,32,0.06); border: 1px solid rgba(139,32,32,0.2); }
+    .vs-col.good { background: rgba(201,145,61,0.1); border: 1px solid rgba(201,145,61,0.4); }
+    .vs-col h4 { font-size: 0.78rem; font-weight: 700; margin-bottom: 0.7rem; padding-bottom: 0.4rem; border-bottom: 1px solid currentColor; }
+    .vs-col.bad h4 { color: var(--red); }
+    .vs-col.good h4 { color: var(--gold2); }
+    .vs-col ul { list-style: none; font-size: 0.83rem; line-height: 2; color: var(--text2); }
+    .vs-col.bad ul li::before { content: "× "; color: var(--red); }
+    .vs-col.good ul li::before { content: "✓ "; color: var(--gold2); }
+
+    /* ── CONTENT CARDS ── */
+    .content-card {
+      background: var(--white);
+      border: 1px solid var(--gold3);
+      border-radius: 8px;
+      padding: 2rem 1.4rem;
+      margin-bottom: 1.4rem;
+      position: relative;
+    }
+    .content-card .num {
+      position: absolute;
+      top: -13px; left: 1.3rem;
+      background: linear-gradient(135deg, var(--gold), var(--gold2));
+      color: var(--white);
+      font-size: 0.68rem;
+      font-weight: 700;
+      padding: 0.28rem 0.9rem;
+      border-radius: 999px;
+      letter-spacing: 0.1em;
+    }
+    .content-card h3 {
+      font-family: "Noto Serif JP", serif;
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--brown);
+      margin-bottom: 0.9rem;
+      padding-top: 0.3rem;
+    }
+    .content-card p { font-size: 0.9rem; line-height: 1.9; color: var(--text2); }
+    .content-card p + p { margin-top: 0.7rem; }
+
+    /* carousel inside card */
+    .card-carousel {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.6rem;
+      margin: 1rem 0;
+    }
+    .card-carousel img {
+      border-radius: 6px;
+      box-shadow: 0 2px 12px var(--shadow);
+    }
+    .card-carousel-caption {
+      font-size: 0.78rem;
+      color: var(--text2);
+      text-align: center;
+      margin-top: 0.3rem;
+      opacity: 0.8;
+    }
+
+    .speech {
+      background: rgba(201,145,61,0.08);
+      border-left: 3px solid var(--gold3);
+      padding: 0.75rem 1rem;
+      margin: 0.9rem 0;
+      font-size: 0.83rem;
+      color: var(--text2);
+      border-radius: 0 4px 4px 0;
+      font-style: italic;
+    }
+
+    /* ── TOKUTEN ── */
+    .tokuten-badge {
+      display: inline-block;
+      background: linear-gradient(135deg, var(--red), #B83030);
+      color: var(--white);
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.15em;
+      padding: 0.28rem 0.9rem;
+      border-radius: 999px;
+      margin-bottom: 0.5rem;
+    }
+    .tokuten-card {
+      background: var(--white);
+      border: 2px solid var(--gold3);
+      border-radius: 8px;
+      padding: 1.8rem 1.4rem;
+      margin-bottom: 1.3rem;
+    }
+    .tokuten-card h3 {
+      font-family: "Noto Serif JP", serif;
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: var(--brown);
+      margin-bottom: 0.9rem;
+    }
+    .tokuten-card p { font-size: 0.9rem; line-height: 1.9; color: var(--text2); }
+    .stop-list { list-style: none; margin: 0.8rem 0; }
+    .stop-list li { padding: 0.3rem 0 0.3rem 1.4rem; position: relative; font-size: 0.9rem; color: var(--text2); }
+    .stop-list li::before { content: "→"; position: absolute; left: 0; color: var(--red); }
+
+    /* ── FLOW ── */
+    .flow-sec { background: var(--cream2); }
+    .flow-steps { display: flex; flex-direction: column; gap: 0; margin: 1.5rem 0; }
+    .flow-step {
+      display: flex;
+      align-items: flex-start;
+      gap: 1rem;
+      padding: 1.2rem;
+      background: var(--white);
+      border: 1px solid var(--gold3);
+      border-radius: 8px;
+      margin-bottom: 0.5rem;
+      position: relative;
+    }
+    .flow-num {
+      background: linear-gradient(135deg, var(--gold), var(--gold2));
+      color: var(--white);
+      font-family: "Noto Serif JP", serif;
+      font-weight: 900;
+      font-size: 1rem;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .flow-body h4 { font-size: 0.92rem; font-weight: 700; color: var(--brown); margin-bottom: 0.2rem; }
+    .flow-body p { font-size: 0.83rem; color: var(--text2); line-height: 1.7; }
+    .flow-arrow-down {
+      text-align: center;
+      color: var(--gold);
+      font-size: 1.2rem;
+      margin: -0.1rem 0;
+    }
+
+    /* ── WHY ── */
+    .why-box {
+      background: var(--white);
+      border: 2px solid var(--gold3);
+      border-radius: 8px;
+      padding: 1.8rem 1.4rem;
+      text-align: center;
+    }
+    .why-box p { font-size: 0.93rem; line-height: 2; color: var(--text2); }
+    .tagline-list { list-style: none; margin: 1.3rem 0; display: flex; flex-direction: column; gap: 0.5rem; }
+    .tagline-list li {
+      background: linear-gradient(90deg, rgba(201,145,61,0.1), transparent);
+      padding: 0.55rem 1rem 0.55rem 1.1rem;
+      border-left: 3px solid var(--gold);
+      border-radius: 0 4px 4px 0;
+      font-family: "Noto Serif JP", serif;
+      font-size: 0.93rem;
+      font-weight: 600;
+      color: var(--brown);
+    }
+
+    /* ── PRICE ── */
+    .price-frame {
+      background: var(--white);
+      border: 3px solid var(--gold);
+      border-radius: 12px;
+      padding: 2.5rem 1.8rem;
+      text-align: center;
+      box-shadow: 0 8px 40px rgba(201,145,61,0.15);
+      position: relative;
+      overflow: hidden;
+    }
+    .price-frame::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--gold3), var(--gold2), var(--gold3));
+    }
+    .price-label { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.2em; color: var(--gold2); margin-bottom: 0.3rem; }
+    .price-main {
+      font-family: "Noto Serif JP", serif;
+      font-size: clamp(2.5rem, 10vw, 4rem);
+      font-weight: 900;
+      color: var(--red);
+      line-height: 1;
+    }
+    .price-tax { font-size: 0.88rem; color: var(--text2); margin-top: 0.2rem; }
+    .price-future {
+      margin: 1.1rem 0;
+      padding: 0.9rem;
+      background: rgba(201,145,61,0.06);
+      border-radius: 6px;
+      font-size: 0.83rem;
+      color: var(--text2);
+      line-height: 1.9;
+    }
+    .price-future .strikethrough { text-decoration: line-through; opacity: 0.6; }
+
+    /* ── SUMMARY ── */
+    .summary-list { list-style: none; margin: 1.3rem 0; }
+    .summary-list li {
+      padding: 0.85rem 0 0.85rem 1.8rem;
+      position: relative;
+      border-bottom: 1px solid rgba(201,145,61,0.2);
+      font-size: 0.93rem;
+      color: var(--text2);
+    }
+    .summary-list li:last-child { border-bottom: none; }
+    .summary-list li::before { content: "✦"; position: absolute; left: 0; color: var(--gold); }
+    .summary-total {
+      background: linear-gradient(135deg, var(--brown), var(--brown2));
+      color: var(--cream);
+      border-radius: 8px;
+      padding: 1.4rem;
+      text-align: center;
+      margin-top: 1.3rem;
+    }
+    .summary-total .t-label { font-size: 0.78rem; opacity: 0.8; margin-bottom: 0.2rem; }
+    .summary-total .t-price { font-family: "Noto Serif JP", serif; font-size: 1.9rem; font-weight: 900; color: var(--gold3); }
+
+    /* ── FAQ ── */
+    details {
+      background: var(--white);
+      border: 1px solid var(--gold3);
+      border-radius: 8px;
+      margin-bottom: 0.9rem;
+      overflow: hidden;
+    }
+    details[open] { border-color: var(--gold); }
+    summary {
+      padding: 1.1rem 3rem 1.1rem 1.3rem;
+      cursor: pointer;
+      list-style: none;
+      font-weight: 700;
+      color: var(--brown);
+      font-size: 0.93rem;
+      position: relative;
+    }
+    summary::-webkit-details-marker { display: none; }
+    summary::after {
+      content: "+";
+      position: absolute;
+      right: 1.3rem; top: 50%;
+      transform: translateY(-50%);
+      color: var(--gold);
+      font-size: 1.2rem;
+      transition: transform 0.2s;
+    }
+    details[open] summary::after { transform: translateY(-50%) rotate(45deg); }
+    .faq-answer {
+      padding: 0 1.3rem 1.1rem;
+      font-size: 0.88rem;
+      color: var(--text2);
+      line-height: 1.9;
+      border-top: 1px solid rgba(201,145,61,0.2);
+      padding-top: 0.9rem;
+    }
+    .faq-answer p + p { margin-top: 0.6rem; }
+
+    /* ── FINAL ── */
+    .final-sec {
+      background: linear-gradient(180deg, var(--cream3), var(--cream2));
+      text-align: center;
+    }
+    .final-h2 {
+      font-family: "Noto Serif JP", serif;
+      font-size: clamp(1.15rem, 4.5vw, 1.75rem);
+      font-weight: 900;
+      color: var(--brown);
+      line-height: 1.6;
+      margin: 0.8rem 0;
+    }
+    .final-checklist { list-style: none; text-align: left; max-width: 340px; margin: 1.2rem auto; }
+    .final-checklist li { padding: 0.35rem 0 0.35rem 1.6rem; position: relative; font-size: 0.88rem; color: var(--text2); }
+    .final-checklist li::before { content: "✓"; position: absolute; left: 0; color: var(--gold2); font-weight: 700; }
+
+    footer {
+      background: var(--brown);
+      color: rgba(248,240,227,0.55);
+      text-align: center;
+      padding: 2rem 1.5rem;
+      font-size: 0.72rem;
+    }
+
+    @media (max-width: 420px) {
+      .vs-grid { grid-template-columns: 1fr; }
+      .card-carousel { grid-template-columns: 1fr 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- STICKY NAV -->
+<nav class="sticky-nav">
+  <span class="nav-title">あひる式クリエイティブ実践パッケージ</span>
+  <a href="https://forms.gle/sSfqXVWcxVGZEoNz7" class="nav-btn">先行価格で手に入れる →</a>
+</nav>
+
+
+<!-- ══════ HERO ══════ -->
+<section class="hero">
+  <div class="hero-badge">先行販売 限定価格</div>
+  <h1 class="hero-copy">
+    画像生成AI、<br>
+    <span class="accent">また買って終わる</span><br>
+    つもりですか。
+  </h1>
+  <p class="hero-sub">
+    気になって触る。すごそうで買う。<br>
+    でも、結局使い方が分からなくて止まる。<br><br>
+    そんな人のために、今回は<br>
+    <strong>「作れる」だけで終わらないパッケージ</strong> を作りました。
+  </p>
+  <div class="hero-title-block">
+    <div class="ornament">✦ ✦ ✦</div>
+    <p class="hero-product-name">あひる式クリエイティブ実践パッケージ</p>
+    <div class="ornament">✦ ✦ ✦</div>
+  </div>
+  <ul class="hero-items">
+    <li>あひる式対話型クリエイティブ生成GPT</li>
+    <li>カルーセル生成AI</li>
+    <li>漫画生成AI</li>
+    <li>超初心者向けスタートマニュアル</li>
+    <li>作ったあとに止まらないクリエイティブ活用ガイド</li>
+    <li>購入者限定クリエイティブ活用セミナー</li>
+  </ul>
+  <div class="hero-price-block">
+    <p class="hero-price-label">先行販売価格</p>
+    <p class="hero-price">9,800<span style="font-size:0.5em">円</span></p>
+    <p class="hero-price-note">正式販売予定価格 19,800円</p>
+  </div>
+  <a href="https://forms.gle/sSfqXVWcxVGZEoNz7" class="cta-btn"><span>先行価格で手に入れる →</span></a>
+  <p class="cta-sub">※フォーム送信後、詳細をご案内します</p>
+</section>
+
+
+<!-- ══════ COUNTDOWN ══════ -->
+<div class="countdown-wrap">
+  <p class="countdown-label">▶ 3日限定 — 先行価格終了まで</p>
+  <div class="countdown">
+    <div class="cd-unit">
+      <div class="cd-num" id="cd-d">--</div>
+      <div class="cd-label">日</div>
+    </div>
+    <span class="cd-sep">:</span>
+    <div class="cd-unit">
+      <div class="cd-num" id="cd-h">--</div>
+      <div class="cd-label">時間</div>
+    </div>
+    <span class="cd-sep">:</span>
+    <div class="cd-unit">
+      <div class="cd-num" id="cd-m">--</div>
+      <div class="cd-label">分</div>
+    </div>
+    <span class="cd-sep">:</span>
+    <div class="cd-unit">
+      <div class="cd-num" id="cd-s">--</div>
+      <div class="cd-label">秒</div>
+    </div>
+  </div>
+  <p class="countdown-note">この価格で入れるのは、このタイミングだけです</p>
+</div>
+
+
+<!-- ══════ PROBLEM ══════ -->
+<section>
+  <p class="sec-label">before</p>
+  <h2 class="sec-h2">本当は、こういう気持ち<br>ありませんか</h2>
+  <div class="divider"><span class="divider-icon">◇</span></div>
+
+  <div class="thought-box">
+    <p>本当はやってみたい。</p>
+    <p>本当は、こういう画像を自分で作れたらいいなと思ってる。</p>
+    <p>本当は、在宅で何か前に進める武器がほしい。</p>
+  </div>
+
+  <p style="font-weight:700; color:var(--brown); margin: 1.3rem 0 0.7rem; font-size:0.93rem;">でも現実には、</p>
+  <ul class="problem-list">
+    <li>何から触ればいいか分からない</li>
+    <li>何て入力すればいいか分からない</li>
+    <li>なんとなく画像は出ても、これで合ってるか分からない</li>
+    <li>作れても、どこでどう使うのか分からない</li>
+  </ul>
+
+  <p style="font-size:0.88rem; color:var(--text2); margin-bottom:1.2rem;">ここで止まる。</p>
+  <p style="font-size:0.88rem; color:var(--text2); margin-bottom:1rem;">しかも一番しんどいのは、<strong style="color:var(--brown)">それを何回も繰り返してること</strong>だと思います。</p>
+
+  <div class="loop-box">
+    <p style="font-size:0.83rem; color:var(--text2); margin-bottom:0.7rem;">心当たり、ありませんか</p>
+    <div class="loop-steps">
+      <span class="loop-step">新しいAIを見る</span>
+      <span class="loop-arrow">↓</span>
+      <span class="loop-step">また良さそうな商品を見る</span>
+      <span class="loop-arrow">↓</span>
+      <span class="loop-step">今度こそいけるかもと思う</span>
+      <span class="loop-arrow">↓</span>
+      <span class="loop-step" style="background:rgba(139,32,32,0.12)">また止まる</span>
+    </div>
+  </div>
+
+  <p style="font-size:0.88rem; color:var(--text2); margin: 1.2rem 0; line-height:2;">
+    開いて終わる。保存して終わる。「時間ある時にやろう」で終わる。
+  </p>
+
+  <div class="insight-box">
+    <p>
+      これ、あなたのセンスがないからじゃない。<br><br>
+      <span class="highlight">問題はもっと手前です。</span><br><br>
+      「使い方が分からなくて止まるところ」まで、<br>先に埋められていない商品ばかりだった。<br><br>
+      ただそれだけです。
+    </p>
+  </div>
+</section>
+
+
+<!-- ══════ SOLUTION ══════ -->
+<section style="background:linear-gradient(180deg,var(--cream2),var(--cream))">
+  <p class="sec-label">solution</p>
+  <h2 class="sec-h2">だから今回は、<br>止まる場所ごと潰しました</h2>
+  <div class="divider"><span class="divider-icon">◇</span></div>
+
+  <p style="font-size:0.9rem; color:var(--text2); margin-bottom:1.3rem; line-height:1.9;">
+    今回売っているのは、単体のGPTでも、単体の画像生成ノウハウでもありません。<br><br>
+    <strong style="color:var(--brown);">初心者が止まる場所を、最初から潰してある実践パッケージ</strong>です。
+  </p>
+
+  <div class="vs-grid">
+    <div class="vs-col bad">
+      <h4>普通の商品</h4>
+      <ul>
+        <li>GPTだけ渡される</li>
+        <li>テンプレだけ渡される</li>
+        <li>すごい機能の説明だけ</li>
+      </ul>
+    </div>
+    <div class="vs-col good">
+      <h4>今回のパッケージ</h4>
+      <ul>
+        <li>作る</li>
+        <li>使う</li>
+        <li>広げる</li>
+        <li>売る方向に進める</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="insight-box" style="margin-top:1.3rem;">
+    <p>
+      "便利そう" で終わるものじゃない。<br><br>
+      <span class="highlight">"ここまで面倒見てくれるなら、<br>今回は止まらないかも"</span><br><br>
+      と思えるものにしています。
+    </p>
+  </div>
+</section>
+
+
+<!-- ══════ CONTENTS ══════ -->
+<section>
+  <p class="sec-label">contents</p>
+  <h2 class="sec-h2">このパッケージで<br>手に入るもの</h2>
+  <div class="divider"><span class="divider-icon">◇</span></div>
+
+  <!-- ITEM 1 -->
+  <div class="content-card">
+    <span class="num">ITEM 01</span>
+    <h3>あひる式 対話型クリエイティブ生成GPT</h3>
+    <p>これは、<strong>うまく言葉にできない人のためのGPT</strong>です。</p>
+    <div class="speech">
+      「こういう感じ」「もっと女性向けで」「宣伝っぽくしたい」<br>
+      「目立つけど安っぽくはしたくない」
+    </div>
+    <p>みたいに、ざっくり話すだけで、コピーの方向性も含めてクリエイティブを組み立てていけます。</p>
+    <p style="margin-top:0.7rem;">あひる側のコピーライティングとマーケティングの知見が入っています。ただ綺麗な画像を作るためじゃなく、<strong style="color:var(--brown)">反応を取りにいく見せ方</strong>まで含めて前に進めるためのGPTです。</p>
+  </div>
+
+  <!-- ITEM 2 -->
+  <div class="content-card">
+    <span class="num">ITEM 02</span>
+    <h3>カルーセル生成AI</h3>
+    <p>今のSNSって、1枚画像より<strong>カルーセルで教育して保存させる流れがかなり強い</strong>です。</p>
+
+    <!-- ★ carousel images here -->
+    <div class="card-carousel">
+      <img src="carousel-01.png" alt="売れない人、順番ミスってます">
+      <img src="carousel-02.png" alt="なぜ売れないのか？">
+      <img src="carousel-03.png" alt="じゃあ何からやるべき？">
+      <img src="carousel-04.png" alt="順番、間違えないで">
+    </div>
+    <p class="card-carousel-caption">↑ このパッケージで作れるカルーセルのイメージ</p>
+
+    <p style="margin-top:0.8rem;">でも初心者の人って、ここでも止まるんですよね。</p>
+    <ul class="problem-list" style="margin: 0.8rem 0;">
+      <li>何枚で作ればいいのか</li>
+      <li>どういう順番で見せればいいのか</li>
+      <li>最後に何を言えばいいのか</li>
+    </ul>
+    <p>そこを埋めるために、カルーセル専用で使える形も入れています。</p>
+  </div>
+
+  <!-- ITEM 3 -->
+  <div class="content-card">
+    <span class="num">ITEM 03</span>
+    <h3>漫画生成AI</h3>
+    <p><strong>漫画って、かなり強いです。</strong>文字だけでは届かない感情が一気に入るから。</p>
+    <ul class="stop-list" style="margin-top:0.8rem;">
+      <li>共感投稿</li>
+      <li>悩みの言語化</li>
+      <li>生活感のあるストーリー</li>
+      <li>ビフォーアフター</li>
+    </ul>
+    <p style="margin-top:0.8rem;">こういうものは、漫画にするとかなり伝わりやすい。</p>
+    <div style="background:rgba(201,145,61,0.08); border-radius:6px; padding:0.9rem; margin-top:0.9rem; font-size:0.85rem; line-height:1.9; color:var(--text2);">
+      対話型で方向性を作る<br>
+      カルーセルで教育する<br>
+      漫画で感情を動かす<br><br>
+      クリエイティブの役割ごとに<strong style="color:var(--brown)">使い分けられるように</strong>しています。
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════ TOKUTEN ══════ -->
+<section style="background:var(--cream2)">
+  <p class="sec-label">bonus</p>
+  <h2 class="sec-h2">でも、今回の<br>本当の価値はここから</h2>
+  <div class="divider"><span class="divider-icon">◇</span></div>
+
+  <p style="font-size:0.9rem; color:var(--text2); margin-bottom:1.3rem; line-height:1.9;">
+    GPTやAIを3つ渡すだけでも商品にはなります。でも、それだとまた止まる人が出る。<br><br>
+    だから今回は、<strong style="color:var(--red)">「使い方が分からない」まで先に潰す特典</strong>を入れています。
+  </p>
+
+  <div class="tokuten-card">
+    <div class="tokuten-badge">特典 1</div>
+    <h3>超初心者向け スタートマニュアル</h3>
+    <p>最初に必要なのは、難しい知識じゃありません。<strong style="color:var(--brown)">最初の1回をちゃんと成功させること</strong>です。</p>
+    <p style="margin-top:0.7rem;">どこを開くのか。何から触ればいいのか。最初にどこまでやればいいのか。何で止まりやすいのか。ここを初心者向けにかなり分かりやすく整理しました。</p>
+    <ul class="stop-list" style="margin-top:0.9rem;">
+      <li>買ったのに開かない</li>
+      <li>開いたけど難しくて閉じる</li>
+      <li>よく分からなくて先延ばしにする</li>
+    </ul>
+    <p style="margin-top:0.7rem; font-size:0.88rem;">そういう止まり方を防ぎます。</p>
+  </div>
+
+  <div class="tokuten-card">
+    <div class="tokuten-badge">特典 2</div>
+    <h3>作ったあとに止まらない<br>クリエイティブ活用ガイド</h3>
+    <p>本当の問題は、作り方より先に、<strong style="color:var(--red)">使い方が分からないこと</strong>です。</p>
+    <p style="margin-top:0.7rem;">どんな画像を、いつ、どこで、何のために使うのか。そして、そのクリエイティブをどうやって集客や販売につなげるのか。</p>
+    <p style="margin-top:0.7rem;">マーケティング会社と制作会社の現場知見を前提に、そこをかなり具体的に整理しています。</p>
+    <div style="background:rgba(201,145,61,0.1); border-radius:6px; padding:0.9rem; margin-top:0.9rem; font-size:0.83rem; font-style:italic; color:var(--brown);">
+      「誰の、どの状態の悩みを、どこまで前に進めるクリエイティブなのか」<br><br>
+      ここまで考えられるようになります。
+    </div>
+    <p style="margin-top:0.7rem; font-size:0.88rem; color:var(--text2);">ただ画像を作る人ではなく、<strong style="color:var(--brown)">反応を取るために使える人</strong>になりやすい。</p>
+  </div>
+
+  <div class="tokuten-card">
+    <div class="tokuten-badge">特典 3</div>
+    <h3>購入者限定<br>クリエイティブ活用セミナー</h3>
+    <p>テキストを読んでも、やっぱり止まる人はいます。だから今回は、<strong style="color:var(--brown)">購入者限定でセミナーもやります。</strong></p>
+    <ul class="stop-list" style="margin-top:0.9rem;">
+      <li>何を作ればいいか</li>
+      <li>どういう順番で出せばいいか</li>
+      <li>どこを強く見せればいいか</li>
+      <li>どう販売につなげればいいか</li>
+    </ul>
+    <p style="margin-top:0.7rem; font-size:0.88rem; color:var(--text2);">つまり今回は、渡して終わりじゃない。ここもかなり大きいです。</p>
+  </div>
+</section>
+
+
+<!-- ══════ PURCHASE FLOW ══════ -->
+<section class="flow-sec">
+  <p class="sec-label">flow</p>
+  <h2 class="sec-h2">購入から使うまでの流れ</h2>
+  <div class="divider"><span class="divider-icon">◇</span></div>
+
+  <div class="flow-steps">
+    <div class="flow-step">
+      <div class="flow-num">1</div>
+      <div class="flow-body">
+        <h4>フォームから申し込む</h4>
+        <p>下のボタンからフォームに回答。先行価格 9,800円 で申し込み完了。</p>
+      </div>
+    </div>
+    <div class="flow-arrow-down">↓</div>
+    <div class="flow-step">
+      <div class="flow-num">2</div>
+      <div class="flow-body">
+        <h4>GPT・AIのリンクが届く</h4>
+        <p>登録メールにGPTリンク・カルーセルAI・漫画AI・マニュアルを送付します。</p>
+      </div>
+    </div>
+    <div class="flow-arrow-down">↓</div>
+    <div class="flow-step">
+      <div class="flow-num">3</div>
+      <div class="flow-body">
+        <h4>スタートマニュアルで最初の1回を成功させる</h4>
+        <p>マニュアルに沿って進めるだけ。止まりやすい場所も先に整理してあります。</p>
+      </div>
+    </div>
+    <div class="flow-arrow-down">↓</div>
+    <div class="flow-step">
+      <div class="flow-num">4</div>
+      <div class="flow-body">
+        <h4>活用ガイド＋セミナーで「使える」状態へ</h4>
+        <p>作るだけで終わらず、集客・販売につなげる使い方まで前に進めます。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════ WHY ══════ -->
+<section>
+  <p class="sec-label">why</p>
+  <h2 class="sec-h2">なぜここまでやるのか</h2>
+  <div class="divider"><span class="divider-icon">◇</span></div>
+
+  <div class="why-box">
+    <p>
+      理由はシンプルです。<br><br>
+      変な商品をまた買って、<br>また使えずに終わってほしくないから。<br><br>
+      画像生成AIは今後も増えます。GPTも増える。ノウハウも増える。<br><br>
+      でもその一方で、<br>
+      <strong style="color:var(--red)">「結局また私は使えなかった」</strong><br>
+      って人も増えます。<br><br>
+      だから今回は、ただ機能を渡すんじゃなく、<br>
+      <strong style="color:var(--brown)">使える状態になるところまで設計したもの</strong>として出しています。
+    </p>
+  </div>
+
+  <ul class="tagline-list" style="margin-top:1.3rem;">
+    <li>作れる。</li>
+    <li>使える。</li>
+    <li>広げられる。</li>
+    <li>売れる方向に前に進める。</li>
+  </ul>
+
+  <p style="text-align:center; font-family:'Noto Serif JP',serif; font-weight:700; color:var(--brown); font-size:0.98rem; margin-top:0.5rem;">
+    そこまで含めて、このパッケージです。
+  </p>
+</section>
+
+
+<!-- ══════ PRICE ══════ -->
+<section style="background:linear-gradient(180deg,var(--cream2),var(--cream3))">
+  <p class="sec-label">price</p>
+  <h2 class="sec-h2">価格</h2>
+  <div class="divider"><span class="divider-icon">◇</span></div>
+
+  <div class="price-frame">
+    <p class="price-label">先行販売価格</p>
+    <p class="price-main">¥9,800</p>
+    <p class="price-tax">（税込）</p>
+    <div class="price-future">
+      <p>正式販売では <span class="strikethrough">19,800円</span> を予定。</p>
+      <p>内容の拡張次第では <span class="strikethrough">29,800円</span> まで上げていく想定です。</p>
+      <br>
+      <p style="color:var(--brown); font-weight:600;">今の条件で入れるのは、このタイミングだけになる可能性が高いです。</p>
+    </div>
+    <a href="https://forms.gle/sSfqXVWcxVGZEoNz7" class="cta-btn"><span>先行価格で手に入れる →</span></a>
+    <p class="cta-sub">※フォーム送信後、詳細をご案内します</p>
+  </div>
+</section>
+
+
+<!-- ══════ SUMMARY ══════ -->
+<section>
+  <p class="sec-label">summary</p>
+  <h2 class="sec-h2">今回の内容を<br>もう一度まとめます</h2>
+  <div class="divider"><span class="divider-icon">◇</span></div>
+
+  <p style="font-size:0.88rem; color:var(--text2); margin-bottom:0.9rem;">今回あなたが手に入れるのは、単体のAIではありません。</p>
+
+  <ul class="summary-list">
+    <li>あひる式対話型クリエイティブ生成GPT</li>
+    <li>カルーセル生成AI</li>
+    <li>漫画生成AI</li>
+    <li>超初心者向けスタートマニュアル</li>
+    <li>作ったあとに止まらないクリエイティブ活用ガイド</li>
+    <li>購入者限定クリエイティブ活用セミナー</li>
+  </ul>
+
+  <div class="summary-total">
+    <p class="t-label">ここまで全部入れて</p>
+    <p class="t-price">先行 9,800円</p>
+  </div>
+
+  <p style="text-align:center; font-size:0.83rem; color:var(--text2); margin-top:0.9rem; line-height:1.8;">
+    雑に安売りしてるわけじゃない。<br>
+    <strong style="color:var(--brown)">今回はちゃんと前に進みたい人に、先に渡したい</strong>から、この形にしています。
+  </p>
+</section>
+
+
+<!-- ══════ FAQ ══════ -->
+<section style="background:var(--cream2)">
+  <p class="sec-label">FAQ</p>
+  <h2 class="sec-h2">よくある質問</h2>
+  <div class="divider"><span class="divider-icon">◇</span></div>
+
+  <details>
+    <summary>Q. 画像生成AIをほぼ触ったことがないんですが、大丈夫ですか？</summary>
+    <div class="faq-answer">
+      <p>はい。むしろその人向けです。</p>
+      <p>今回のパッケージは、使いこなせる人向けではなく、<strong>最初の1歩で止まっている人向けに作っています。</strong>スタートマニュアルも入れているし、活用ガイドもあるし、セミナーもやります。</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>Q. GPTだけじゃなく、ガイドやセミナーまで本当に必要ですか？</summary>
+    <div class="faq-answer">
+      <p>必要です。というか、そこがないとまた止まる人が多いです。</p>
+      <p>今回の価値は、GPTそのものより<strong>止まる場所を先に潰してあること</strong>にあると思ってください。</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>Q. なんでこの価格で出せるんですか？</summary>
+    <div class="faq-answer">
+      <p>先行販売だからです。正式販売前の段階なので、今だけ入りやすい条件で案内しています。</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>Q. 購入後、いつセミナーに参加できますか？</summary>
+    <div class="faq-answer">
+      <p>申し込み後にセミナー日程をご案内します。日程が合わない場合は録画でのご提供も予定しています。</p>
+    </div>
+  </details>
+</section>
+
+
+<!-- ══════ FINAL CTA ══════ -->
+<section class="final-sec">
+  <div class="ornament">✦ ✦ ✦</div>
+
+  <h2 class="final-h2">
+    またAIを見て終わる側でいるのか。<br>
+    それとも今回は、<br>ちゃんと前に進む側に回るのか。
+  </h2>
+
+  <div class="divider"><span class="divider-icon">◇</span></div>
+
+  <p style="font-size:0.93rem; color:var(--text2); line-height:2; margin:1rem 0;">
+    今回のパッケージは、その分かれ道にある商品だと思っています。
+  </p>
+
+  <ul class="final-checklist">
+    <li>ツールだけ渡して終わりじゃない</li>
+    <li>ガイドまである</li>
+    <li>セミナーまである</li>
+    <li>今回は止まりにくい</li>
+  </ul>
+
+  <p style="font-family:'Noto Serif JP',serif; font-weight:700; color:var(--brown); font-size:1rem; margin:1.3rem 0; line-height:1.8;">
+    それで先行 <span style="color:var(--red); font-size:1.3em;">9,800円</span> です。
+  </p>
+
+  <p style="font-size:0.93rem; color:var(--text2); line-height:2; margin-bottom:1.5rem;">
+    もし少しでも、<br>
+    <strong style="color:var(--brown)">「これ、今の自分に必要かも」</strong><br>
+    と思ったなら。<br><br>
+    その感覚を後回しにしない方がいいです。<br><br>
+    また次のAI、また次のノウハウを見に行く前に、<br>
+    今回はここで、<strong style="color:var(--brown)">ちゃんと前に進んでください。</strong>
+  </p>
+
+  <a href="https://forms.gle/sSfqXVWcxVGZEoNz7" class="cta-btn" style="max-width:480px;">
+    <span>先行価格で手に入れる →</span>
+  </a>
+  <p class="cta-sub">※フォーム送信後、詳細をご案内します</p>
+
+  <div class="ornament" style="margin-top:3rem;">✦ ✦ ✦</div>
+</section>
+
+
+<footer>
+  <p>あひる式クリエイティブ実践パッケージ</p>
+  <p style="margin-top:0.4rem;">© 2026 あひる / PlayTree</p>
+</footer>
+
+
+<script>
+  // Countdown to April 22, 2026 23:59 (3日限定)
+  const deadline = new Date('2026-04-22T23:59:00+09:00');
+  function updateCountdown() {
+    const now = new Date();
+    const diff = deadline - now;
+    if (diff <= 0) {
+      document.getElementById('cd-d').textContent = '00';
+      document.getElementById('cd-h').textContent = '00';
+      document.getElementById('cd-m').textContent = '00';
+      document.getElementById('cd-s').textContent = '00';
+      return;
+    }
+    const d = Math.floor(diff / 86400000);
+    const h = Math.floor((diff % 86400000) / 3600000);
+    const m = Math.floor((diff % 3600000) / 60000);
+    const s = Math.floor((diff % 60000) / 1000);
+    document.getElementById('cd-d').textContent = String(d).padStart(2,'0');
+    document.getElementById('cd-h').textContent = String(h).padStart(2,'0');
+    document.getElementById('cd-m').textContent = String(m).padStart(2,'0');
+    document.getElementById('cd-s').textContent = String(s).padStart(2,'0');
+  }
+  updateCountdown();
+  setInterval(updateCountdown, 1000);
+</script>
+</body>
+</html>
