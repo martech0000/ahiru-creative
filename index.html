@@ -621,6 +621,60 @@
       font-size: 0.72rem;
     }
 
+    /* ── MANGA PREPARING ── */
+    .manga-preparing {
+      background: var(--cream2);
+      border: 1px dashed var(--gold3);
+      border-radius: 8px;
+      padding: 1.8rem 1.2rem;
+      text-align: center;
+      margin: 1rem 0;
+    }
+    .manga-gen-label {
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.25em;
+      color: var(--gold2);
+      margin-bottom: 0.7rem;
+    }
+    .manga-gen-title {
+      font-family: "Noto Serif JP", serif;
+      font-size: clamp(1rem, 4vw, 1.4rem);
+      font-weight: 900;
+      color: var(--brown);
+      margin-bottom: 0.5rem;
+    }
+    .manga-gen-sub {
+      font-size: 0.82rem;
+      color: var(--text2);
+      margin-bottom: 1rem;
+    }
+    .manga-progress-bar {
+      background: rgba(201,145,61,0.2);
+      border-radius: 999px;
+      height: 6px;
+      max-width: 320px;
+      margin: 0 auto 0.6rem;
+      overflow: hidden;
+    }
+    .manga-progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--gold3), var(--gold2));
+      border-radius: 999px;
+      animation: manga-load 4s ease-in-out infinite alternate;
+    }
+    @keyframes manga-load {
+      0%   { width: 20%; }
+      100% { width: 85%; }
+    }
+    .manga-gen-file {
+      font-size: 0.75rem;
+      color: var(--text2);
+      opacity: 0.65;
+      font-family: monospace;
+    }
+
     @media (max-width: 420px) {
       .vs-grid { grid-template-columns: 1fr; }
       .card-carousel { grid-template-columns: 1fr 1fr; }
@@ -848,6 +902,16 @@
       <li>ビフォーアフター</li>
     </ul>
     <p style="margin-top:0.8rem;">こういうものは、漫画にするとかなり伝わりやすい。</p>
+
+    <!-- manga preparing placeholder -->
+    <div class="manga-preparing">
+      <p class="manga-gen-label">GENERATING SAMPLES</p>
+      <p class="manga-gen-title">漫画サンプル、ただいま生成中です。</p>
+      <p class="manga-gen-sub">出来上がり次第、この場所に掲載します。お楽しみにお待ちください。</p>
+      <div class="manga-progress-bar"><div class="manga-progress-fill"></div></div>
+      <p class="manga-gen-file">manga_samples.png / rendering…</p>
+    </div>
+
     <div style="background:rgba(201,145,61,0.08); border-radius:6px; padding:0.9rem; margin-top:0.9rem; font-size:0.85rem; line-height:1.9; color:var(--text2);">
       対話型で方向性を作る<br>
       カルーセルで教育する<br>
@@ -1125,7 +1189,7 @@
 
 <script>
   // Countdown to April 22, 2026 23:59 (3日限定)
-  const deadline = new Date('2026-04-22T23:59:00+09:00');
+  const deadline = new Date('2026-04-21T23:59:00+09:00');
   function updateCountdown() {
     const now = new Date();
     const diff = deadline - now;
