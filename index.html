@@ -621,6 +621,64 @@
       font-size: 0.72rem;
     }
 
+    /* ── VALUE TABLE ── */
+    .value-table {
+      border: 2px solid var(--gold3);
+      border-radius: 8px;
+      overflow: hidden;
+      margin: 1rem 0;
+    }
+    .value-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0.75rem 1.1rem;
+      border-bottom: 1px solid rgba(201,145,61,0.2);
+      background: var(--white);
+      gap: 0.5rem;
+    }
+    .value-name {
+      font-size: 0.83rem;
+      color: var(--text2);
+      flex: 1;
+    }
+    .value-price {
+      font-size: 0.83rem;
+      font-weight: 700;
+      color: var(--brown2);
+      white-space: nowrap;
+      text-decoration: line-through;
+      opacity: 0.6;
+    }
+    .value-total-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0.9rem 1.1rem;
+      background: rgba(201,145,61,0.1);
+    }
+    .value-total-label {
+      font-family: "Noto Serif JP", serif;
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--brown);
+    }
+    .value-total-price {
+      font-family: "Noto Serif JP", serif;
+      font-size: 1.05rem;
+      font-weight: 900;
+      color: var(--brown);
+      text-decoration: line-through;
+      opacity: 0.7;
+    }
+    .value-arrow {
+      text-align: center;
+      font-size: 2rem;
+      color: var(--gold);
+      margin: 0.5rem 0;
+      line-height: 1;
+    }
+
     /* ── MANGA PREPARING ── */
     .manga-preparing {
       background: var(--cream2);
@@ -856,14 +914,21 @@
   <!-- ITEM 1 -->
   <div class="content-card">
     <span class="num">ITEM 01</span>
-    <h3>あひる式 対話型クリエイティブ生成GPT</h3>
+    <h3>あひる式 対話型クリエイティブ生成GPT<br><span style="font-size:0.8em; color:var(--gold2);">― アップデート版</span></h3>
+
+    <div style="background:rgba(139,32,32,0.06); border:1px solid rgba(139,32,32,0.18); border-radius:6px; padding:0.8rem 1rem; margin-bottom:1rem; font-size:0.83rem; color:var(--brown); line-height:1.8;">
+      <strong>📌 今使っている方へ</strong><br>
+      現在みなさんにプレゼントしているものはデモ版です。<br>
+      今回のパッケージでは、<strong>マーケティング知見を大幅に追加したアップデート版</strong>をお渡しします。
+    </div>
+
     <p>これは、<strong>うまく言葉にできない人のためのGPT</strong>です。</p>
     <div class="speech">
       「こういう感じ」「もっと女性向けで」「宣伝っぽくしたい」<br>
       「目立つけど安っぽくはしたくない」
     </div>
     <p>みたいに、ざっくり話すだけで、コピーの方向性も含めてクリエイティブを組み立てていけます。</p>
-    <p style="margin-top:0.7rem;">あひる側のコピーライティングとマーケティングの知見が入っています。ただ綺麗な画像を作るためじゃなく、<strong style="color:var(--brown)">反応を取りにいく見せ方</strong>まで含めて前に進めるためのGPTです。</p>
+    <p style="margin-top:0.7rem;">デモ版との違いは、<strong style="color:var(--brown)">反応を取りにいく見せ方の設計</strong>まで含めてある点。ただ画像を出すためのGPTじゃなく、「売れる方向に前に進める」ために作り直しています。</p>
   </div>
 
   <!-- ITEM 2 -->
@@ -1078,18 +1143,43 @@
 
   <p style="font-size:0.88rem; color:var(--text2); margin-bottom:0.9rem;">今回あなたが手に入れるのは、単体のAIではありません。</p>
 
-  <ul class="summary-list">
-    <li>あひる式対話型クリエイティブ生成GPT</li>
-    <li>カルーセル生成AI</li>
-    <li>漫画生成AI</li>
-    <li>超初心者向けスタートマニュアル</li>
-    <li>作ったあとに止まらないクリエイティブ活用ガイド</li>
-    <li>購入者限定クリエイティブ活用セミナー</li>
-  </ul>
+  <div class="value-table">
+    <div class="value-row">
+      <span class="value-name">あひる式対話型クリエイティブ生成GPT</span>
+      <span class="value-price">19,800円相当</span>
+    </div>
+    <div class="value-row">
+      <span class="value-name">カルーセル生成AI</span>
+      <span class="value-price">9,800円相当</span>
+    </div>
+    <div class="value-row">
+      <span class="value-name">漫画生成AI</span>
+      <span class="value-price">9,800円相当</span>
+    </div>
+    <div class="value-row">
+      <span class="value-name">超初心者向けスタートマニュアル</span>
+      <span class="value-price">4,980円相当</span>
+    </div>
+    <div class="value-row">
+      <span class="value-name">作ったあとに止まらないクリエイティブ活用ガイド</span>
+      <span class="value-price">14,800円相当</span>
+    </div>
+    <div class="value-row">
+      <span class="value-name">購入者限定 クリエイティブ活用セミナー</span>
+      <span class="value-price">19,800円相当</span>
+    </div>
+    <div class="value-total-row">
+      <span class="value-total-label">合計</span>
+      <span class="value-total-price">78,980円相当</span>
+    </div>
+  </div>
+
+  <div class="value-arrow">↓</div>
 
   <div class="summary-total">
-    <p class="t-label">ここまで全部入れて</p>
-    <p class="t-price">先行 9,800円</p>
+    <p class="t-label">先行販売価格</p>
+    <p class="t-price">9,800円</p>
+    <p style="font-size:0.78rem; opacity:0.7; margin-top:0.3rem;">（78,980円相当が、今だけこの価格）</p>
   </div>
 
   <p style="text-align:center; font-size:0.83rem; color:var(--text2); margin-top:0.9rem; line-height:1.8;">
